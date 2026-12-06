@@ -40,9 +40,9 @@ const FIXTURE = [
   { jornada: 6, local: "Praga", visitante: "Pacaembu", fecha: "2026-11-17", cancha: "Novales", resultado: "" },
   { jornada: 6, local: "Bella Vista", visitante: "Remeros", fecha: "2026-11-17", cancha: "H. Vespa", resultado: "" },
   { jornada: 6, local: "Sandu", visitante: "Anastasia", fecha: "2026-11-18", cancha: "Ing. L. Álvarez", resultado: "" },
-  { jornada: 6, local: "Independiente", visitante: "Esparta", fecha: "2026-11-18", cancha: "Saratsola", resultado: "" },
+  { jornada: 6, local: "Independiente", visitante: "Esparta", fecha: "2026-11-18", cancha: "Saratsola", resultado: "96-53", planilla: "https://www.lrbs.com.uy/prod/1/292/CAI.VS.CAE.18.NOVIEMBRE..pdf" },
 
-  { jornada: 7, local: "Esparta", visitante: "Bella Vista", fecha: "2026-11-21", cancha: "16 de Junio", resultado: "" },
+  { jornada: 7, local: "Esparta", visitante: "Bella Vista", fecha: "2026-11-21", cancha: "16 de Junio", resultado: "65-84", planilla: "https://www.lrbs.com.uy/prod/1/292/ESP.VS.BVI.21.NOVIEMBRE..pdf" },
   { jornada: 7, local: "Pacaembu", visitante: "Sandu", fecha: "2026-11-21", cancha: "Novales", resultado: "" },
   { jornada: 7, local: "Anastasia", visitante: "Independiente", fecha: "2026-11-23", cancha: "Socios Fundadores", resultado: "" },
   { jornada: 7, local: "Racing", visitante: "Praga", fecha: "2026-11-23", cancha: "12 de Mayo", resultado: "" },
@@ -50,11 +50,11 @@ const FIXTURE = [
 
   { jornada: 8, local: "Sandu", visitante: "Racing", fecha: "2026-11-26", cancha: "Ing. L. Álvarez", resultado: "" },
   { jornada: 8, local: "Bella Vista", visitante: "Independiente", fecha: "2026-11-26", cancha: "H. Vespa", resultado: "" },
-  { jornada: 8, local: "Nacional", visitante: "Esparta", fecha: "2026-11-27", cancha: "Coloso Tricolor", resultado: "" },
+  { jornada: 8, local: "Nacional", visitante: "Esparta", fecha: "2026-11-27", cancha: "Coloso Tricolor", resultado: "67-71", planilla: "https://www.lrbs.com.uy/prod/1/292/NAC.vs.ESP.27.NOVIEMBRE..pdf" },
   { jornada: 8, local: "Praga", visitante: "Remeros", fecha: "2026-11-28", cancha: "Della Santa", resultado: "" },
   { jornada: 8, local: "Pacaembu", visitante: "Anastasia", fecha: "2026-11-30", cancha: "Novales", resultado: "" },
 
-  { jornada: 9, local: "Esparta", visitante: "Praga", fecha: "2026-12-02", cancha: "16 de Junio", resultado: "" },
+  { jornada: 9, local: "Esparta", visitante: "Praga", fecha: "2026-12-02", cancha: "16 de Junio", resultado: "90-91", planilla: "https://www.lrbs.com.uy/prod/1/292/ESP.VS.PRA.3.DICIEMBRE..pdf" },
   { jornada: 9, local: "Anastasia", visitante: "Bella Vista", fecha: "2026-12-03", cancha: "Socios Fundadores", resultado: "" },
   { jornada: 9, local: "Remeros", visitante: "Sandu", fecha: "2026-12-03", cancha: "M. Bellini", resultado: "" },
   { jornada: 9, local: "Independiente", visitante: "Nacional", fecha: "2026-12-04", cancha: "Saratsola", resultado: "" },
